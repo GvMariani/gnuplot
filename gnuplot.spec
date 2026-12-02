@@ -11,7 +11,7 @@ Version:		6.0.6
 Release:		1
 License:		Freeware-like
 Group:		Sciences/Other
-Url:		https://www.gnuplot.info/
+Url:		http://www.gnuplot.info/
 Source0:	https://downloads.sourceforge.net/project/gnuplot/%{name}/%{version}/%{name}-%{version}.tar.gz
 #Source1:	http://cars9.uchicago.edu/~ravel/software/gnuplot-mode/gnuplot-mode.%%{modeversion}.tar.gz
 Source1:	https://github.com/emacs-gnuplot/gnuplot/archive/refs/tags/gnuplot-%{modeversion}.tar.gz
